@@ -1,0 +1,16 @@
+{
+  "configurations": [
+    
+    {
+        "name": "Dart",
+        "type": "dart",
+        "request": "launch",
+        "program": "bin/main.dart"
+    },
+    {
+      "name": "Dart",
+      "request": "launch",
+      "type": "dart"
+    }
+  ]
+}
